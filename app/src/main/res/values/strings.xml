@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Eye Comfort</string>
+    <string name="app_name_bn">আই কমফোর্ট</string>
+    <string name="app_tagline">চোখের আরামের অফলাইন সঙ্গী</string>
+
+    <!-- Navigation -->
+    <string name="nav_control">নিয়ন্ত্রণ</string>
+    <string name="nav_modes">মোড</string>
+    <string name="nav_eye_care">চোখের যত্ন</string>
+    <string name="nav_reports">রিপোর্ট</string>
+
+    <!-- Status & Emergency -->
+    <string name="status_active">সক্রিয়</string>
+    <string name="status_inactive">বন্ধ</string>
+    <string name="emergency_off_short">জরুরি বন্ধ</string>
+    <string name="emergency_off_full">সব কিছু বন্ধ করুন</string>
+    <string name="emergency_off_desc">ফিল্টার, অতিরিক্ত ডিম, রিমাইন্ডার ও ক্যামেরা সেশন সাথে সাথে বন্ধ হবে।</string>
+    <string name="emergency_off_done">সব ফিল্টার ও সেশন বন্ধ করা হয়েছে।</string>
+
+    <!-- Quick Settings Tile -->
+    <string name="tile_label">আই কমফোর্ট</string>
+    <string name="tile_subtitle_on">সক্রিয় আছে</string>
+    <string name="tile_subtitle_off">বন্ধ আছে</string>
+
+    <!-- Widget -->
+    <string name="widget_description">আই কমফোর্ট দ্রুত চালু, বন্ধ ও জরুরি বন্ধ করার উইজেট</string>
+    <string name="widget_turn_on">চালু করুন</string>
+    <string name="widget_turn_off">বন্ধ করুন</string>
+
+    <!-- Notification Channels -->
+    <string name="channel_overlay_name">স্ক্রিন ফিল্টার সেবা</string>
+    <string name="channel_overlay_desc">অন্যান্য অ্যাপের উপরে চোখের আরামের ফিল্টার ও ডিমার চালু রাখে।</string>
+    <string name="channel_reminder_name">চোখের যত্নের রিমাইন্ডার</string>
+    <string name="channel_reminder_desc">২০-২০-২০, চোখের পলক, পানি পান ও ঘুমের সময়ের রিমাইন্ডার।</string>
+    <string name="channel_usage_name">স্ক্রিন-টাইম সতর্কতা</string>
+    <string name="channel_usage_desc">দৈনিক স্ক্রিন-টাইম সীমা পেরিয়ে গেলে কোমল সতর্কতা দেখায়।</string>
+
+    <!-- Foreground Notification -->
+    <string name="notif_filter_on_title">আই কমফোর্ট চালু আছে</string>
+    <string name="notif_filter_off_title">আই কমফোর্ট বন্ধ আছে</string>
+    <string name="notif_action_on">চালু</string>
+    <string name="notif_action_off">বন্ধ</string>
+    <string name="notif_action_emergency">জরুরি বন্ধ</string>
+
+    <!-- Accessibility / Content Descriptions -->
+    <string name="cd_eye_care_banner">চোখের প্রশান্তির চিত্র</string>
+    <string name="cd_back">পেছনে যান</string>
+    <string name="cd_emergency_off">সব কিছু জরুরি বন্ধ করুন</string>
+    <string name="cd_app_icon">অ্যাপ আইকন</string>
+    <string name="cd_close">বন্ধ করুন</string>
+
+    <!-- Medical Disclaimer -->
+    <string name="medical_disclaimer_title">গুরুত্বপূর্ণ সতর্কতা</string>
+    <string name="medical_disclaimer_body">আই কমফোর্ট কেবল চোখের ক্লান্তি ও অস্বস্তি কমাতে সাহায্য করে। এটি চোখের সব ধরনের ক্ষতি প্রতিরোধ করে না এবং চোখের ডাক্তারের পরামর্শের বিকল্প নয়। দীর্ঘস্থায়ী সমস্যা হলে বিশেষজ্ঞের পরামর্শ নিন।</string>
+</resources>

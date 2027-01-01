@@ -1,0 +1,6 @@
+{
+  "name": "Eye Comfort",
+  "description": "সম্পূর্ণ অফলাইন ও বাংলা ভাষার চোখের আরাম অ্যাপ — স্ক্রিন ডিমার, ব্লু লাইট ফিল্টার, চোখের বিশ্রাম ও স্ক্রিন-টাইম রিপোর্ট।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

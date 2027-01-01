@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ec_background">#FF0B0D10</color>
+    <color name="ec_surface">#FF15181E</color>
+    <color name="ec_surface_elevated">#FF1E232C</color>
+    <color name="ec_amber_primary">#FFFFB347</color>
+    <color name="ec_sage_secondary">#FF6FD3B2</color>
+    <color name="ec_coral_emergency">#FFFF6B6B</color>
+    <color name="ec_text_primary">#FFF4F1EA</color>
+    <color name="ec_text_secondary">#FFB8C0CC</color>
+    <color name="ec_border">#FF2E3542</color>
+    <color name="ic_launcher_background">#FF11151E</color>
+</resources>
